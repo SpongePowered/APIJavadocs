@@ -83,20 +83,20 @@ loadScripts(document, 'script');</script>
 <!-- ======== START OF CLASS DATA ======== -->
 <div class="header">
 <div class="sub-title"><span class="package-label-in-type">Package</span>&nbsp;<a href="package-summary.html">org.spongepowered.api.world.server</a></div>
-<h1 title="Interface TicketType.Builder" class="title">Interface TicketType.Builder&lt;T&gt;</h1>
+<h1 title="Interface TicketType.Builder" class="title">Interface TicketType.Builder</h1>
 </div>
 <section class="class-description" id="class-description">
 <dl class="notes">
 <dt>All Superinterfaces:</dt>
-<dd><code><a href="../../util/ResettableBuilder.html" title="interface in org.spongepowered.api.util">ResettableBuilder</a>&lt;T,<wbr><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a>&lt;T&gt;&gt;</code></dd>
+<dd><code><a href="../../util/ResettableBuilder.html" title="interface in org.spongepowered.api.util">ResettableBuilder</a>&lt;<a href="TicketType.html" title="interface in org.spongepowered.api.world.server">TicketType</a>,<wbr><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a>&gt;</code></dd>
 </dl>
 <dl class="notes">
 <dt>Enclosing interface:</dt>
-<dd><code><a href="TicketType.html" title="interface in org.spongepowered.api.world.server">TicketType</a>&lt;<a href="TicketType.html" title="type parameter in TicketType">T</a>&gt;</code></dd>
+<dd><code><a href="TicketType.html" title="interface in org.spongepowered.api.world.server">TicketType</a></code></dd>
 </dl>
 <hr>
-<div class="type-signature"><span class="modifiers">public static interface </span><span class="element-name type-name-label">TicketType.Builder&lt;T&gt;</span><span class="extends-implements">
-extends <a href="../../util/ResettableBuilder.html" title="interface in org.spongepowered.api.util">ResettableBuilder</a>&lt;T,<wbr><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a>&lt;T&gt;&gt;</span></div>
+<div class="type-signature"><span class="modifiers">public static interface </span><span class="element-name type-name-label">TicketType.Builder</span><span class="extends-implements">
+extends <a href="../../util/ResettableBuilder.html" title="interface in org.spongepowered.api.util">ResettableBuilder</a>&lt;<a href="TicketType.html" title="interface in org.spongepowered.api.world.server">TicketType</a>,<wbr><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a>&gt;</span></div>
 </section>
 <section class="summary">
 <ul class="summary-list">
@@ -111,27 +111,33 @@ extends <a href="../../util/ResettableBuilder.html" title="interface in org.spon
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.html" title="interface in org.spongepowered.api.world.server">TicketType</a><wbr>&lt;<a href="TicketType.Builder.html" title="type parameter in TicketType.Builder">T</a>&gt;</code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.html" title="interface in org.spongepowered.api.world.server">TicketType</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#build()" class="member-name-link">build</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">Builds a new <a href="TicketType.html" title="interface in org.spongepowered.api.world.server"><code>type</code></a>.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a><wbr>&lt;<a href="TicketType.Builder.html" title="type parameter in TicketType.Builder">T</a>&gt;</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#comparator(java.util.Comparator)" class="member-name-link">comparator</a><wbr>(@Nullable <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Comparator.html" title="class or interface in java.util" class="external-link">Comparator</a>&lt;<a href="TicketType.Builder.html" title="type parameter in TicketType.Builder">T</a>&gt;&nbsp;comparator)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
-<div class="block">Sets the <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Comparator.html" title="class or interface in java.util" class="external-link"><code>comparator</code></a> used by requested <a href="Ticket.html" title="interface in org.spongepowered.api.world.server"><code>tickets</code></a>
- of this type used to determine the appropriate ticket to be used during collisions.</div>
-</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a><wbr>&lt;<a href="TicketType.Builder.html" title="type parameter in TicketType.Builder">T</a>&gt;</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#lifetime(org.spongepowered.api.util.Ticks)" class="member-name-link">lifetime</a><wbr>(<a href="../../util/Ticks.html" title="interface in org.spongepowered.api.util">Ticks</a>&nbsp;lifetime)</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#canExpireIfUnloaded(boolean)" class="member-name-link">canExpireIfUnloaded</a><wbr>(boolean&nbsp;canExpireIfUnloaded)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#keepsWorldActive(boolean)" class="member-name-link">keepsWorldActive</a><wbr>(boolean&nbsp;keepsWorldActive)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="block">Sets whether tickets of this type keeps the world active.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#lifetime(org.spongepowered.api.util.Ticks)" class="member-name-link">lifetime</a><wbr>(<a href="../../util/Ticks.html" title="interface in org.spongepowered.api.util">Ticks</a>&nbsp;lifetime)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">Sets the lifetime of the <a href="TicketType.html" title="interface in org.spongepowered.api.world.server"><code>type</code></a>.</div>
 </div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a><wbr>&lt;<a href="TicketType.Builder.html" title="type parameter in TicketType.Builder">T</a>&gt;</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#name(java.lang.String)" class="member-name-link">name</a><wbr>(@NonNull <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
-<div class="block">Sets the name of the <a href="TicketType.html" title="interface in org.spongepowered.api.world.server"><code>type</code></a>.</div>
-</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#loadsChunks(boolean)" class="member-name-link">loadsChunks</a><wbr>(boolean&nbsp;loadsChunks)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#persists(boolean)" class="member-name-link">persists</a><wbr>(boolean&nbsp;persists)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#simulatesChunks(boolean)" class="member-name-link">simulatesChunks</a><wbr>(boolean&nbsp;simulatesChunks)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">&nbsp;</div>
 </div>
 </div>
 </div>
@@ -150,39 +156,71 @@ extends <a href="../../util/ResettableBuilder.html" title="interface in org.spon
 <h2>Method Details</h2>
 <ul class="member-list">
 <li>
-<section class="detail" id="name(java.lang.String)">
-<h3>name</h3>
-<div class="member-signature"><span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a>&lt;<a href="TicketType.Builder.html" title="type parameter in TicketType.Builder">T</a>&gt;</span>&nbsp;<span class="element-name">name</span><wbr><span class="parameters">(@NonNull <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</span></div>
-<div class="block">Sets the name of the <a href="TicketType.html" title="interface in org.spongepowered.api.world.server"><code>type</code></a>.</div>
+<section class="detail" id="persists(boolean)">
+<h3>persists</h3>
+<div class="member-signature"><span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></span>&nbsp;<span class="element-name">persists</span><wbr><span class="parameters">(boolean&nbsp;persists)</span></div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>name</code> - The name</dd>
+<dd><code>persists</code> - Whether tickets of this type are persisted when the world is shut down.</dd>
 <dt>Returns:</dt>
-<dd>The builder, for chaining</dd>
+<dd>This builder, for chaining</dd>
 </dl>
 </section>
 </li>
 <li>
-<section class="detail" id="comparator(java.util.Comparator)">
-<h3>comparator</h3>
-<div class="member-signature"><span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a>&lt;<a href="TicketType.Builder.html" title="type parameter in TicketType.Builder">T</a>&gt;</span>&nbsp;<span class="element-name">comparator</span><wbr><span class="parameters">(@Nullable <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Comparator.html" title="class or interface in java.util" class="external-link">Comparator</a>&lt;<a href="TicketType.Builder.html" title="type parameter in TicketType.Builder">T</a>&gt;&nbsp;comparator)</span></div>
-<div class="block">Sets the <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Comparator.html" title="class or interface in java.util" class="external-link"><code>comparator</code></a> used by requested <a href="Ticket.html" title="interface in org.spongepowered.api.world.server"><code>tickets</code></a>
- of this type used to determine the appropriate ticket to be used during collisions.
- <p>
- If this call is omitted, it is up to the implementation on how the comparison is handled.
- In the official implementation, the resulting comparison value is '0'.</div>
+<section class="detail" id="loadsChunks(boolean)">
+<h3>loadsChunks</h3>
+<div class="member-signature"><span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></span>&nbsp;<span class="element-name">loadsChunks</span><wbr><span class="parameters">(boolean&nbsp;loadsChunks)</span></div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>comparator</code> - The comparator</dd>
+<dd><code>loadsChunks</code> - Whether tickets of this type will load chunks.</dd>
 <dt>Returns:</dt>
-<dd>The builder, for chaining</dd>
+<dd>This builder, for chaining</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="simulatesChunks(boolean)">
+<h3>simulatesChunks</h3>
+<div class="member-signature"><span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></span>&nbsp;<span class="element-name">simulatesChunks</span><wbr><span class="parameters">(boolean&nbsp;simulatesChunks)</span></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>simulatesChunks</code> - Whether tickets of this type will cause chunks to update their blocks and entities.</dd>
+<dt>Returns:</dt>
+<dd>This builder, for chaining</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="keepsWorldActive(boolean)">
+<h3>keepsWorldActive</h3>
+<div class="member-signature"><span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></span>&nbsp;<span class="element-name">keepsWorldActive</span><wbr><span class="parameters">(boolean&nbsp;keepsWorldActive)</span></div>
+<div class="block">Sets whether tickets of this type keeps the world active.
+ The world may stop processing after being inactive for a certain amount of time.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>keepsWorldActive</code> - Whether tickets of this type keeps the world active.</dd>
+<dt>Returns:</dt>
+<dd>This builder, for chaining</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="canExpireIfUnloaded(boolean)">
+<h3>canExpireIfUnloaded</h3>
+<div class="member-signature"><span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></span>&nbsp;<span class="element-name">canExpireIfUnloaded</span><wbr><span class="parameters">(boolean&nbsp;canExpireIfUnloaded)</span></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>canExpireIfUnloaded</code> - Whether tickets of this type count down their remaining ticks even their chunks are not loaded.</dd>
+<dt>Returns:</dt>
+<dd>This builder, for chaining</dd>
 </dl>
 </section>
 </li>
 <li>
 <section class="detail" id="lifetime(org.spongepowered.api.util.Ticks)">
 <h3>lifetime</h3>
-<div class="member-signature"><span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a>&lt;<a href="TicketType.Builder.html" title="type parameter in TicketType.Builder">T</a>&gt;</span>&nbsp;<span class="element-name">lifetime</span><wbr><span class="parameters">(<a href="../../util/Ticks.html" title="interface in org.spongepowered.api.util">Ticks</a>&nbsp;lifetime)</span></div>
+<div class="member-signature"><span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></span>&nbsp;<span class="element-name">lifetime</span><wbr><span class="parameters">(<a href="../../util/Ticks.html" title="interface in org.spongepowered.api.util">Ticks</a>&nbsp;lifetime)</span></div>
 <div class="block">Sets the lifetime of the <a href="TicketType.html" title="interface in org.spongepowered.api.world.server"><code>type</code></a>.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
@@ -195,7 +233,7 @@ extends <a href="../../util/ResettableBuilder.html" title="interface in org.spon
 <li>
 <section class="detail" id="build()">
 <h3>build</h3>
-<div class="member-signature"><span class="return-type"><a href="TicketType.html" title="interface in org.spongepowered.api.world.server">TicketType</a>&lt;<a href="TicketType.Builder.html" title="type parameter in TicketType.Builder">T</a>&gt;</span>&nbsp;<span class="element-name">build</span>()</div>
+<div class="member-signature"><span class="return-type"><a href="TicketType.html" title="interface in org.spongepowered.api.world.server">TicketType</a></span>&nbsp;<span class="element-name">build</span>()</div>
 <div class="block">Builds a new <a href="TicketType.html" title="interface in org.spongepowered.api.world.server"><code>type</code></a>.</div>
 <dl class="notes">
 <dt>Returns:</dt>
