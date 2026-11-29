@@ -59,7 +59,11 @@ loadScripts(document, 'script');</script>
 <li><a href="#method-detail" tabindex="0">Method Details</a>
 <ol class="toc-list">
 <li><a href="#builder()" tabindex="0">builder()</a></li>
-<li><a href="#name()" tabindex="0">name()</a></li>
+<li><a href="#persists()" tabindex="0">persists()</a></li>
+<li><a href="#loadsChunks()" tabindex="0">loadsChunks()</a></li>
+<li><a href="#simulatesChunks()" tabindex="0">simulatesChunks()</a></li>
+<li><a href="#keepsWorldActive()" tabindex="0">keepsWorldActive()</a></li>
+<li><a href="#canExpireIfUnloaded()" tabindex="0">canExpireIfUnloaded()</a></li>
 <li><a href="#lifetime()" tabindex="0">lifetime()</a></li>
 </ol>
 </li>
@@ -68,17 +72,18 @@ loadScripts(document, 'script');</script>
 <main role="main">
 <!-- ======== START OF CLASS DATA ======== -->
 <div class="header">
-<h1 title="Interface TicketType" class="title">Interface TicketType&lt;T&gt;</h1>
+<h1 title="Interface TicketType" class="title">Interface TicketType</h1>
 </div>
 <section class="class-description" id="class-description">
 <dl class="notes">
-<dt>Type Parameters:</dt>
-<dd><span id="type-param-T"><code>T</code> - The type of value that is associated with a <a href="Ticket.html" title="interface in org.spongepowered.api.world.server"><code>Ticket</code></a> of this
-     type.</span></dd>
+<dt>All Superinterfaces:</dt>
+<dd><code><a href="../../registry/DefaultedRegistryValue.html" title="interface in org.spongepowered.api.registry">DefaultedRegistryValue</a>&lt;<a href="TicketType.html" title="interface in org.spongepowered.api.world.server">TicketType</a>&gt;</code></dd>
 </dl>
 <hr>
 <div class="horizontal-scroll">
-<div class="type-signature"><span class="modifiers">public interface </span><span class="element-name type-name-label">TicketType&lt;T&gt;</span></div>
+<div class="type-signature"><span class="annotations"><a href="../../util/annotation/CatalogedBy.html" title="annotation interface in org.spongepowered.api.util.annotation">@CatalogedBy</a>(<a href="TicketTypes.html" title="class in org.spongepowered.api.world.server">TicketTypes</a>.class)
+</span><span class="modifiers">public interface </span><span class="element-name type-name-label">TicketType</span><span class="extends-implements">
+extends <a href="../../registry/DefaultedRegistryValue.html" title="interface in org.spongepowered.api.registry">DefaultedRegistryValue</a>&lt;<a href="TicketType.html" title="interface in org.spongepowered.api.world.server">TicketType</a>&gt;</span></div>
 <div class="block">Represents a type of <a href="Ticket.html" title="interface in org.spongepowered.api.world.server"><code>chunk loading ticket</code></a> that can be obtained
 to ensure chunks remain loaded in a <a href="ServerWorld.html" title="interface in org.spongepowered.api.world.server"><code>ServerWorld</code></a>.</div>
 </div>
@@ -95,7 +100,7 @@ to ensure chunks remain loaded in a <a href="ServerWorld.html" title="interface 
 <div class="table-header col-second">Interface</div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color"><code>static interface&nbsp;</code></div>
-<div class="col-second even-row-color"><code><a href="TicketType.Builder.html" class="type-name-link" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a>&lt;<a href="TicketType.Builder.html#type-param-T" title="type parameter in TicketType.Builder">T</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="TicketType.Builder.html" class="type-name-link" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></code></div>
 <div class="col-last even-row-color">&nbsp;</div>
 </div>
 </section>
@@ -111,22 +116,37 @@ to ensure chunks remain loaded in a <a href="ServerWorld.html" title="interface 
 <div class="table-header col-first">Modifier and Type</div>
 <div class="table-header col-second">Method</div>
 <div class="table-header col-last">Description</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static &lt;T&gt;&nbsp;<a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a><wbr>&lt;T&gt;</code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab1"><code>static <a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1"><code><a href="#builder()" class="member-name-link">builder</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#canExpireIfUnloaded()" class="member-name-link">canExpireIfUnloaded</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#keepsWorldActive()" class="member-name-link">keepsWorldActive</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
+<div class="block">Gets whether tickets of this type keeps the world active.</div>
+</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="../../util/Ticks.html" title="interface in org.spongepowered.api.util">Ticks</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#lifetime()" class="member-name-link">lifetime</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
 <div class="block">Gets the lifetime of any <a href="Ticket.html" title="interface in org.spongepowered.api.world.server"><code>tickets</code></a> of this type.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#name()" class="member-name-link">name</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">
-<div class="block">The name of this type.</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#loadsChunks()" class="member-name-link">loadsChunks</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>boolean</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#persists()" class="member-name-link">persists</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code>boolean</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3"><code><a href="#simulatesChunks()" class="member-name-link">simulatesChunks</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab3">&nbsp;</div>
 </div>
 </div>
 </div>
-</div>
+<div class="inherited-list">
+<h3 id="methods-inherited-from-class-org.spongepowered.api.registry.DefaultedRegistryValue">Methods inherited from interface&nbsp;<a href="../../registry/DefaultedRegistryValue.html#method-summary" title="interface in org.spongepowered.api.registry">DefaultedRegistryValue</a></h3>
+<code><a href="../../registry/DefaultedRegistryValue.html#asDefaultedReference(org.spongepowered.api.registry.DefaultedRegistryType)" title="asDefaultedReference(DefaultedRegistryType)">asDefaultedReference</a>, <a href="../../registry/DefaultedRegistryValue.html#findKey(org.spongepowered.api.registry.DefaultedRegistryType)" title="findKey(DefaultedRegistryType)">findKey</a>, <a href="../../registry/DefaultedRegistryValue.html#key(org.spongepowered.api.registry.DefaultedRegistryType)" title="key(DefaultedRegistryType)">key</a></code></div>
 </section>
 </li>
 </ul>
@@ -142,19 +162,68 @@ to ensure chunks remain loaded in a <a href="ServerWorld.html" title="interface 
 <section class="detail" id="builder()">
 <h3>builder</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="type-parameters">&lt;T&gt;</span>&nbsp;<span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a>&lt;T&gt;</span>&nbsp;<span class="element-name">builder</span>()</div>
+<div class="member-signature"><span class="modifiers">static</span>&nbsp;<span class="return-type"><a href="TicketType.Builder.html" title="interface in org.spongepowered.api.world.server">TicketType.Builder</a></span>&nbsp;<span class="element-name">builder</span>()</div>
 </div>
 </section>
 </li>
 <li>
-<section class="detail" id="name()">
-<h3>name</h3>
+<section class="detail" id="persists()">
+<h3>persists</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">name</span>()</div>
-<div class="block">The name of this type.</div>
+<div class="member-signature"><span class="return-type">boolean</span>&nbsp;<span class="element-name">persists</span>()</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>The name</dd>
+<dd>Whether tickets of this type are persisted when the world is shut down.</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="loadsChunks()">
+<h3>loadsChunks</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="return-type">boolean</span>&nbsp;<span class="element-name">loadsChunks</span>()</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Whether tickets of this type will load chunks.</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="simulatesChunks()">
+<h3>simulatesChunks</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="return-type">boolean</span>&nbsp;<span class="element-name">simulatesChunks</span>()</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Whether tickets of this type will cause chunks to update their blocks and entities.</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="keepsWorldActive()">
+<h3>keepsWorldActive</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="return-type">boolean</span>&nbsp;<span class="element-name">keepsWorldActive</span>()</div>
+<div class="block">Gets whether tickets of this type keeps the world active.
+The world may stop processing after being inactive for a certain amount of time.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Whether tickets of this type keeps the world active.</dd>
+</dl>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="canExpireIfUnloaded()">
+<h3>canExpireIfUnloaded</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="return-type">boolean</span>&nbsp;<span class="element-name">canExpireIfUnloaded</span>()</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>Whether tickets of this type count down their remaining ticks even their chunks are not loaded.</dd>
 </dl>
 </div>
 </section>
