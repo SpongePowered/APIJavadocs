@@ -72,6 +72,7 @@ loadScripts(document, 'script');</script>
 <li><a href="#FIRE_SPREAD" tabindex="0">FIRE_SPREAD</a></li>
 <li><a href="#GROWTH_ORIGIN" tabindex="0">GROWTH_ORIGIN</a></li>
 <li><a href="#IGNITER" tabindex="0">IGNITER</a></li>
+<li><a href="#ITEM_COOLDOWN" tabindex="0">ITEM_COOLDOWN</a></li>
 <li><a href="#LAST_DAMAGE_SOURCE" tabindex="0">LAST_DAMAGE_SOURCE</a></li>
 <li><a href="#LOCATION" tabindex="0">LOCATION</a></li>
 <li><a href="#MOVEMENT_TYPE" tabindex="0">MOVEMENT_TYPE</a></li>
@@ -197,111 +198,117 @@ the origin <a href="../block/BlockSnapshot.html" title="interface in org.spongep
 <div class="col-last odd-row-color">
 <div class="block">Used when an <a href="../entity/living/Living.html" title="interface in org.spongepowered.api.entity.living"><code>Living</code></a> ignites causing an <a href="../world/explosion/Explosion.html" title="interface in org.spongepowered.api.world.explosion"><code>Explosion</code></a>.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="cause/entity/damage/source/DamageSource.html" title="interface in org.spongepowered.api.event.cause.entity.damage.source">DamageSource</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#LAST_DAMAGE_SOURCE" class="member-name-link">LAST_DAMAGE_SOURCE</a></code></div>
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../util/Ticks.html" title="interface in org.spongepowered.api.util">Ticks</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#ITEM_COOLDOWN" class="member-name-link">ITEM_COOLDOWN</a></code></div>
 <div class="col-last even-row-color">
+<div class="block">Used when a <a href="../entity/living/player/Player.html" title="interface in org.spongepowered.api.entity.living.player"><code>Player</code></a> interacts with an item that is on
+cooldown, and holds the remaining cooldown.</div>
+</div>
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="cause/entity/damage/source/DamageSource.html" title="interface in org.spongepowered.api.event.cause.entity.damage.source">DamageSource</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#LAST_DAMAGE_SOURCE" class="member-name-link">LAST_DAMAGE_SOURCE</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Represents the last <a href="cause/entity/damage/source/DamageSource.html" title="interface in org.spongepowered.api.event.cause.entity.damage.source"><code>DamageSource</code></a> to an <a href="../entity/Entity.html" title="interface in org.spongepowered.api.entity"><code>Entity</code></a>.</div>
 </div>
-<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/server/ServerLocation.html" title="interface in org.spongepowered.api.world.server">ServerLocation</a>&gt;</code></div>
-<div class="col-second odd-row-color"><code><a href="#LOCATION" class="member-name-link">LOCATION</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/server/ServerLocation.html" title="interface in org.spongepowered.api.world.server">ServerLocation</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#LOCATION" class="member-name-link">LOCATION</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Used during command execution, indicates the <a href="../world/server/ServerLocation.html" title="interface in org.spongepowered.api.world.server"><code>ServerLocation</code></a> that the
 command is centered around.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="cause/entity/MovementType.html" title="interface in org.spongepowered.api.event.cause.entity">MovementType</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#MOVEMENT_TYPE" class="member-name-link">MOVEMENT_TYPE</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="cause/entity/MovementType.html" title="interface in org.spongepowered.api.event.cause.entity">MovementType</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#MOVEMENT_TYPE" class="member-name-link">MOVEMENT_TYPE</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Represents the <a href="cause/entity/MovementType.html" title="interface in org.spongepowered.api.event.cause.entity"><code>MovementType</code></a> when an entity moves.</div>
 </div>
-<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../block/BlockSnapshot.html" title="interface in org.spongepowered.api.block">BlockSnapshot</a>&gt;</code></div>
-<div class="col-second odd-row-color"><code><a href="#NEIGHBOR_NOTIFY_SOURCE" class="member-name-link">NEIGHBOR_NOTIFY_SOURCE</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../block/BlockSnapshot.html" title="interface in org.spongepowered.api.block">BlockSnapshot</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#NEIGHBOR_NOTIFY_SOURCE" class="member-name-link">NEIGHBOR_NOTIFY_SOURCE</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Represents the source <a href="../block/BlockSnapshot.html" title="interface in org.spongepowered.api.block"><code>BlockSnapshot</code></a> of a block notification.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/UUID.html" title="class or interface in java.util" class="external-link">UUID</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#NOTIFIER" class="member-name-link">NOTIFIER</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/UUID.html" title="class or interface in java.util" class="external-link">UUID</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#NOTIFIER" class="member-name-link">NOTIFIER</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Represents the <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/UUID.html" title="class or interface in java.util" class="external-link"><code>UUID</code></a> of a <a href="../entity/living/player/User.html" title="interface in org.spongepowered.api.entity.living.player"><code>User</code></a> that notified a block.</div>
 </div>
-<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/server/ServerWorld.html" title="interface in org.spongepowered.api.world.server">ServerWorld</a>&gt;</code></div>
-<div class="col-second odd-row-color"><code><a href="#PISTON_EXTEND" class="member-name-link">PISTON_EXTEND</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/server/ServerWorld.html" title="interface in org.spongepowered.api.world.server">ServerWorld</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#PISTON_EXTEND" class="member-name-link">PISTON_EXTEND</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Used when a <a href="../block/BlockTypes.html#PISTON_HEAD"><code>BlockTypes.PISTON_HEAD</code></a> extends.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/server/ServerWorld.html" title="interface in org.spongepowered.api.world.server">ServerWorld</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#PISTON_RETRACT" class="member-name-link">PISTON_RETRACT</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/server/ServerWorld.html" title="interface in org.spongepowered.api.world.server">ServerWorld</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#PISTON_RETRACT" class="member-name-link">PISTON_RETRACT</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Used when a <a href="../block/BlockTypes.html#PISTON_HEAD"><code>BlockTypes.PISTON_HEAD</code></a> retracts.</div>
 </div>
-<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../entity/living/player/Player.html" title="interface in org.spongepowered.api.entity.living.player">Player</a>&gt;</code></div>
-<div class="col-second odd-row-color"><code><a href="#PLAYER" class="member-name-link">PLAYER</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../entity/living/player/Player.html" title="interface in org.spongepowered.api.entity.living.player">Player</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#PLAYER" class="member-name-link">PLAYER</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Represents a <a href="../entity/living/player/Player.html" title="interface in org.spongepowered.api.entity.living.player"><code>Player</code></a>.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/server/ServerWorld.html" title="interface in org.spongepowered.api.world.server">ServerWorld</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#PLAYER_BREAK" class="member-name-link">PLAYER_BREAK</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/server/ServerWorld.html" title="interface in org.spongepowered.api.world.server">ServerWorld</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#PLAYER_BREAK" class="member-name-link">PLAYER_BREAK</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Used when a <a href="../entity/living/player/Player.html" title="interface in org.spongepowered.api.entity.living.player"><code>Player</code></a> breaks a block.</div>
 </div>
-<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/server/ServerWorld.html" title="interface in org.spongepowered.api.world.server">ServerWorld</a>&gt;</code></div>
-<div class="col-second odd-row-color"><code><a href="#PLAYER_PLACE" class="member-name-link">PLAYER_PLACE</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/server/ServerWorld.html" title="interface in org.spongepowered.api.world.server">ServerWorld</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#PLAYER_PLACE" class="member-name-link">PLAYER_PLACE</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Used when a <a href="../entity/living/player/Player.html" title="interface in org.spongepowered.api.entity.living.player"><code>Player</code></a> places a block.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;org.spongepowered.plugin.PluginContainer&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#PLUGIN" class="member-name-link">PLUGIN</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;org.spongepowered.plugin.PluginContainer&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#PLUGIN" class="member-name-link">PLUGIN</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Represents a <code>PluginContainer</code>.</div>
 </div>
-<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/portal/Portal.html" title="interface in org.spongepowered.api.world.portal">Portal</a>&gt;</code></div>
-<div class="col-second odd-row-color"><code><a href="#PORTAL" class="member-name-link">PORTAL</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/portal/Portal.html" title="interface in org.spongepowered.api.world.portal">Portal</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#PORTAL" class="member-name-link">PORTAL</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Represents a <a href="../world/portal/Portal.html" title="interface in org.spongepowered.api.world.portal"><code>Portal</code></a>.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/portal/PortalLogic.html" title="interface in org.spongepowered.api.world.portal">PortalLogic</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#PORTAL_LOGIC" class="member-name-link">PORTAL_LOGIC</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../world/portal/PortalLogic.html" title="interface in org.spongepowered.api.world.portal">PortalLogic</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#PORTAL_LOGIC" class="member-name-link">PORTAL_LOGIC</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Represents a <a href="../world/portal/PortalLogic.html" title="interface in org.spongepowered.api.world.portal"><code>PortalLogic</code></a>.</div>
 </div>
-<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../projectile/source/ProjectileSource.html" title="interface in org.spongepowered.api.projectile.source">ProjectileSource</a>&gt;</code></div>
-<div class="col-second odd-row-color"><code><a href="#PROJECTILE_SOURCE" class="member-name-link">PROJECTILE_SOURCE</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../projectile/source/ProjectileSource.html" title="interface in org.spongepowered.api.projectile.source">ProjectileSource</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#PROJECTILE_SOURCE" class="member-name-link">PROJECTILE_SOURCE</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Represents a <a href="../projectile/source/ProjectileSource.html" title="interface in org.spongepowered.api.projectile.source"><code>ProjectileSource</code></a>.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="https://jd.spongepowered.org/math/2.0.1/org.spongepowered.math/org/spongepowered/math/vector/Vector3d.html" title="class or interface in org.spongepowered.math.vector" class="external-link">Vector3d</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#ROTATION" class="member-name-link">ROTATION</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="https://jd.spongepowered.org/math/2.0.1/org.spongepowered.math/org/spongepowered/math/vector/Vector3d.html" title="class or interface in org.spongepowered.math.vector" class="external-link">Vector3d</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#ROTATION" class="member-name-link">ROTATION</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Represents a rotation as a <a href="https://jd.spongepowered.org/math/2.0.1/org.spongepowered.math/org/spongepowered/math/vector/Vector3d.html" title="class or interface in org.spongepowered.math.vector" class="external-link"><code>Vector3d</code></a>, for use with commands.</div>
 </div>
-<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../profile/GameProfile.html" title="interface in org.spongepowered.api.profile">GameProfile</a>&gt;</code></div>
-<div class="col-second odd-row-color"><code><a href="#SIMULATED_PLAYER" class="member-name-link">SIMULATED_PLAYER</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../profile/GameProfile.html" title="interface in org.spongepowered.api.profile">GameProfile</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#SIMULATED_PLAYER" class="member-name-link">SIMULATED_PLAYER</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Represents a simulated <a href="../entity/living/player/Player.html" title="interface in org.spongepowered.api.entity.living.player"><code>Player</code></a>.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="cause/entity/SpawnType.html" title="interface in org.spongepowered.api.event.cause.entity">SpawnType</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#SPAWN_TYPE" class="member-name-link">SPAWN_TYPE</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="cause/entity/SpawnType.html" title="interface in org.spongepowered.api.event.cause.entity">SpawnType</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#SPAWN_TYPE" class="member-name-link">SPAWN_TYPE</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Represents the <a href="cause/entity/SpawnType.html" title="interface in org.spongepowered.api.event.cause.entity"><code>SpawnType</code></a> of an entity spawn.</div>
 </div>
-<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../service/permission/Subject.html" title="interface in org.spongepowered.api.service.permission">Subject</a>&gt;</code></div>
-<div class="col-second odd-row-color"><code><a href="#SUBJECT" class="member-name-link">SUBJECT</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../service/permission/Subject.html" title="interface in org.spongepowered.api.service.permission">Subject</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#SUBJECT" class="member-name-link">SUBJECT</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Used during command invocation, indicates the <a href="../service/permission/Subject.html" title="interface in org.spongepowered.api.service.permission"><code>Subject</code></a> that
 permission checks should be performed against.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../data/type/HandType.html" title="interface in org.spongepowered.api.data.type">HandType</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#USED_HAND" class="member-name-link">USED_HAND</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../data/type/HandType.html" title="interface in org.spongepowered.api.data.type">HandType</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#USED_HAND" class="member-name-link">USED_HAND</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Represents a <a href="../data/type/HandType.html" title="interface in org.spongepowered.api.data.type"><code>HandType</code></a>.</div>
 </div>
-<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../item/inventory/ItemStackSnapshot.html" title="interface in org.spongepowered.api.item.inventory">ItemStackSnapshot</a>&gt;</code></div>
-<div class="col-second odd-row-color"><code><a href="#USED_ITEM" class="member-name-link">USED_ITEM</a></code></div>
-<div class="col-last odd-row-color">
+<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../item/inventory/ItemStackSnapshot.html" title="interface in org.spongepowered.api.item.inventory">ItemStackSnapshot</a>&gt;</code></div>
+<div class="col-second even-row-color"><code><a href="#USED_ITEM" class="member-name-link">USED_ITEM</a></code></div>
+<div class="col-last even-row-color">
 <div class="block">Represents an <a href="../item/inventory/ItemStackSnapshot.html" title="interface in org.spongepowered.api.item.inventory"><code>ItemStackSnapshot</code></a> of used item.</div>
 </div>
-<div class="col-first even-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../item/inventory/ItemStackSnapshot.html" title="interface in org.spongepowered.api.item.inventory">ItemStackSnapshot</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#WEAPON" class="member-name-link">WEAPON</a></code></div>
-<div class="col-last even-row-color">
+<div class="col-first odd-row-color"><code>static final <a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a><wbr>&lt;<a href="../item/inventory/ItemStackSnapshot.html" title="interface in org.spongepowered.api.item.inventory">ItemStackSnapshot</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#WEAPON" class="member-name-link">WEAPON</a></code></div>
+<div class="col-last odd-row-color">
 <div class="block">Represents an <a href="../item/inventory/ItemStackSnapshot.html" title="interface in org.spongepowered.api.item.inventory"><code>ItemStackSnapshot</code></a> of a weapon.</div>
 </div>
 </div>
@@ -470,6 +477,29 @@ when the <a href="../block/transaction/Operation.html" title="interface in org.s
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a>&lt;<a href="../entity/living/Living.html" title="interface in org.spongepowered.api.entity.living">Living</a>&gt;</span>&nbsp;<span class="element-name">IGNITER</span></div>
 <div class="block">Used when an <a href="../entity/living/Living.html" title="interface in org.spongepowered.api.entity.living"><code>Living</code></a> ignites causing an <a href="../world/explosion/Explosion.html" title="interface in org.spongepowered.api.world.explosion"><code>Explosion</code></a>.</div>
+</div>
+</section>
+</li>
+<li>
+<section class="detail" id="ITEM_COOLDOWN">
+<h3>ITEM_COOLDOWN</h3>
+<div class="horizontal-scroll">
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="EventContextKey.html" title="interface in org.spongepowered.api.event">EventContextKey</a>&lt;<a href="../util/Ticks.html" title="interface in org.spongepowered.api.util">Ticks</a>&gt;</span>&nbsp;<span class="element-name">ITEM_COOLDOWN</span></div>
+<div class="block">Used when a <a href="../entity/living/player/Player.html" title="interface in org.spongepowered.api.entity.living.player"><code>Player</code></a> interacts with an item that is on
+cooldown, and holds the remaining cooldown. This is present on
+<a href="item/inventory/InteractItemEvent.Secondary.Pre.html" title="interface in org.spongepowered.api.event.item.inventory"><code>InteractItemEvent.Secondary.Pre</code></a> and
+<a href="block/InteractBlockEvent.Secondary.Pre.html" title="interface in org.spongepowered.api.event.block"><code>InteractBlockEvent.Secondary.Pre</code></a>.
+<p>
+Vanilla skips using the item for these interactions, but a block
+that is interacted with may still react, such as a chest opening.</div>
+<dl class="notes">
+<dt>See Also:</dt>
+<dd>
+<ul class="tag-list">
+<li><a href="../entity/living/player/CooldownTracker.html" title="interface in org.spongepowered.api.entity.living.player"><code>CooldownTracker</code></a></li>
+</ul>
+</dd>
+</dl>
 </div>
 </section>
 </li>
