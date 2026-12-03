@@ -1065,6 +1065,10 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="org/spongepowered/api/util/locale/Locales.html#AF_ZA" class="member-name-link">AF_ZA</a> - Static variable in class org.spongepowered.api.util.locale.<a href="org/spongepowered/api/util/locale/Locales.html" title="class in org.spongepowered.api.util.locale">Locales</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/event/item/inventory/ChangeInventoryEvent.ValueChange.html#affectedKeys()" class="member-name-link">affectedKeys()</a> - Method in interface org.spongepowered.api.event.item.inventory.<a href="org/spongepowered/api/event/item/inventory/ChangeInventoryEvent.ValueChange.html" title="interface in org.spongepowered.api.event.item.inventory">ChangeInventoryEvent.ValueChange</a></dt>
+<dd>
+<div class="block">Gets the keys affected by this event.</div>
+</dd>
 <dt><a href="org/spongepowered/api/event/impl/world/AbstractDetonateEvent.html#affectedLocations" class="member-name-link">affectedLocations</a> - Variable in class org.spongepowered.api.event.impl.world.<a href="org/spongepowered/api/event/impl/world/AbstractDetonateEvent.html" title="class in org.spongepowered.api.event.impl.world">AbstractDetonateEvent</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/event/impl/world/AbstractDetonateEvent.html#affectedLocations()" class="member-name-link">affectedLocations()</a> - Method in class org.spongepowered.api.event.impl.world.<a href="org/spongepowered/api/event/impl/world/AbstractDetonateEvent.html" title="class in org.spongepowered.api.event.impl.world">AbstractDetonateEvent</a></dt>
@@ -8651,6 +8655,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Fired when a <a href="org/spongepowered/api/entity/living/player/Player.html" title="interface in org.spongepowered.api.entity.living.player"><code>Player</code></a> swaps it's hands.</div>
 </dd>
+<dt><a href="org/spongepowered/api/event/item/inventory/ChangeInventoryEvent.ValueChange.html" class="type-name-link" title="interface in org.spongepowered.api.event.item.inventory">ChangeInventoryEvent.ValueChange</a> - Interface in <a href="org/spongepowered/api/event/item/inventory/package-summary.html">org.spongepowered.api.event.item.inventory</a></dt>
+<dd>
+<div class="block">Fired when a value related to a <a href="org/spongepowered/api/data/Key.html" title="interface in org.spongepowered.api.data"><code>Key</code></a> is changed for an <a href="org/spongepowered/api/item/inventory/ItemStack.html" title="interface in org.spongepowered.api.item.inventory"><code>ItemStack</code></a>.</div>
+</dd>
 <dt><a href="org/spongepowered/api/event/block/entity/ChangeSignEvent.html" class="type-name-link" title="interface in org.spongepowered.api.event.block.entity">ChangeSignEvent</a> - Interface in <a href="org/spongepowered/api/event/block/entity/package-summary.html">org.spongepowered.api.event.block.entity</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/event/world/ChangeWeatherEvent.html" class="type-name-link" title="interface in org.spongepowered.api.event.world">ChangeWeatherEvent</a> - Interface in <a href="org/spongepowered/api/event/world/package-summary.html">org.spongepowered.api.event.world</a></dt>
@@ -12153,6 +12161,8 @@ loadScripts(document, 'script');</script>
 <dt><a href="org/spongepowered/api/event/SpongeEventFactory.html#createChangeInventoryEventPickupPre(org.spongepowered.api.event.Cause,java.util.Optional,java.util.List,org.spongepowered.api.item.inventory.Inventory,org.spongepowered.api.entity.Item,org.spongepowered.api.item.inventory.ItemStackSnapshot)" class="member-name-link">createChangeInventoryEventPickupPre(Cause, Optional&lt;List&lt;ItemStackSnapshot&gt;&gt;, List&lt;ItemStackSnapshot&gt;, Inventory, Item, ItemStackSnapshot)</a> - Static method in class org.spongepowered.api.event.<a href="org/spongepowered/api/event/SpongeEventFactory.html" title="class in org.spongepowered.api.event">SpongeEventFactory</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/event/SpongeEventFactory.html#createChangeInventoryEventSwapHand(org.spongepowered.api.event.Cause,org.spongepowered.api.item.inventory.Inventory,java.util.List)" class="member-name-link">createChangeInventoryEventSwapHand(Cause, Inventory, List&lt;SlotTransaction&gt;)</a> - Static method in class org.spongepowered.api.event.<a href="org/spongepowered/api/event/SpongeEventFactory.html" title="class in org.spongepowered.api.event">SpongeEventFactory</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/event/SpongeEventFactory.html#createChangeInventoryEventValueChange(org.spongepowered.api.event.Cause,java.util.List,org.spongepowered.api.item.inventory.Inventory,java.util.List)" class="member-name-link">createChangeInventoryEventValueChange(Cause, List&lt;Key&lt;?&gt;&gt;, Inventory, List&lt;SlotTransaction&gt;)</a> - Static method in class org.spongepowered.api.event.<a href="org/spongepowered/api/event/SpongeEventFactory.html" title="class in org.spongepowered.api.event">SpongeEventFactory</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/event/SpongeEventFactory.html#createChangeSignEvent(org.spongepowered.api.event.Cause,org.spongepowered.api.data.value.ListValue.Immutable,org.spongepowered.api.data.value.ListValue.Mutable,org.spongepowered.api.block.entity.Sign,boolean)" class="member-name-link">createChangeSignEvent(Cause, ListValue.Immutable&lt;Component&gt;, ListValue.Mutable&lt;Component&gt;, Sign, boolean)</a> - Static method in class org.spongepowered.api.event.<a href="org/spongepowered/api/event/SpongeEventFactory.html" title="class in org.spongepowered.api.event">SpongeEventFactory</a></dt>
 <dd>&nbsp;</dd>
@@ -25236,7 +25246,7 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="org/spongepowered/api/data/Keys.html#INVENTORY" class="member-name-link">INVENTORY</a> - Static variable in class org.spongepowered.api.data.<a href="org/spongepowered/api/data/Keys.html" title="class in org.spongepowered.api.data">Keys</a></dt>
 <dd>
-<div class="block">The <a href="org/spongepowered/api/item/inventory/Inventory.html" title="interface in org.spongepowered.api.item.inventory"><code>Inventory</code></a> held in an <a href="org/spongepowered/api/item/inventory/ItemStack.html" title="interface in org.spongepowered.api.item.inventory"><code>ItemStack</code></a> such as <a href="org/spongepowered/api/item/ItemTypes.html#SHULKER_BOX"><code>ItemTypes.SHULKER_BOX</code></a>.</div>
+<div class="block">The <a href="org/spongepowered/api/item/inventory/Inventory.html" title="interface in org.spongepowered.api.item.inventory"><code>Inventory</code></a> held in an <a href="org/spongepowered/api/item/inventory/ItemStack.html" title="interface in org.spongepowered.api.item.inventory"><code>ItemStack</code></a> such as <a href="org/spongepowered/api/item/ItemTypes.html#SHULKER_BOX"><code>ItemTypes.SHULKER_BOX</code></a> or <a href="org/spongepowered/api/item/ItemTypes.html#BUNDLE"><code>ItemTypes.BUNDLE</code></a>.</div>
 </dd>
 <dt><a href="org/spongepowered/api/advancement/criteria/trigger/Triggers.html#INVENTORY_CHANGED" class="member-name-link">INVENTORY_CHANGED</a> - Static variable in class org.spongepowered.api.advancement.criteria.trigger.<a href="org/spongepowered/api/advancement/criteria/trigger/Triggers.html" title="class in org.spongepowered.api.advancement.criteria.trigger">Triggers</a></dt>
 <dd>&nbsp;</dd>
@@ -45028,8 +45038,11 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/data/Keys.html#SLOT_INDEX" class="member-name-link">SLOT_INDEX</a> - Static variable in class org.spongepowered.api.data.<a href="org/spongepowered/api/data/Keys.html" title="class in org.spongepowered.api.data">Keys</a></dt>
 <dd>
-<div class="block">The index of a <a href="org/spongepowered/api/item/inventory/Slot.html" title="interface in org.spongepowered.api.item.inventory"><code>Slot</code></a> in an <a href="org/spongepowered/api/item/inventory/Inventory.html" title="interface in org.spongepowered.api.item.inventory"><code>Inventory</code></a>
- Readonly</div>
+<div class="block">The index of a <a href="org/spongepowered/api/item/inventory/Slot.html" title="interface in org.spongepowered.api.item.inventory"><code>Slot</code></a> in an <a href="org/spongepowered/api/item/inventory/Inventory.html" title="interface in org.spongepowered.api.item.inventory"><code>Inventory</code></a>.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/Keys.html#SLOT_ITEM_STACK_SNAPSHOT" class="member-name-link">SLOT_ITEM_STACK_SNAPSHOT</a> - Static variable in class org.spongepowered.api.data.<a href="org/spongepowered/api/data/Keys.html" title="class in org.spongepowered.api.data">Keys</a></dt>
+<dd>
+<div class="block">The <a href="org/spongepowered/api/item/inventory/ItemStackSnapshot.html" title="interface in org.spongepowered.api.item.inventory"><code>ItemStackSnapshot</code></a> stored in the holder’s <a href="org/spongepowered/api/item/inventory/Inventory.html" title="interface in org.spongepowered.api.item.inventory"><code>Inventory</code></a> at the <a href="org/spongepowered/api/item/inventory/Slot.html" title="interface in org.spongepowered.api.item.inventory"><code>Slot</code></a> indexed by <a href="org/spongepowered/api/data/Keys.html#SLOT_INDEX"><code>Keys.SLOT_INDEX</code></a>.</div>
 </dd>
 <dt><a href="org/spongepowered/api/data/Keys.html#SLOT_POSITION" class="member-name-link">SLOT_POSITION</a> - Static variable in class org.spongepowered.api.data.<a href="org/spongepowered/api/data/Keys.html" title="class in org.spongepowered.api.data">Keys</a></dt>
 <dd>
