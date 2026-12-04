@@ -1682,6 +1682,11 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Sets the amplitudes.</div>
 </dd>
+<dt><a href="org/spongepowered/api/world/SignalTypes.html#ANALOG" class="member-name-link">ANALOG</a> - Static variable in class org.spongepowered.api.world.<a href="org/spongepowered/api/world/SignalTypes.html" title="class in org.spongepowered.api.world">SignalTypes</a></dt>
+<dd>
+<div class="block">Doesn't directly power anything but can be extracted
+ by some blocks (e.g.</div>
+</dd>
 <dt><a href="org/spongepowered/api/world/generation/structure/StructureSets.html#ANCIENT_CITIES" class="member-name-link">ANCIENT_CITIES</a> - Static variable in class org.spongepowered.api.world.generation.structure.<a href="org/spongepowered/api/world/generation/structure/StructureSets.html" title="class in org.spongepowered.api.world.generation.structure">StructureSets</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/world/generation/structure/Structures.html#ANCIENT_CITY" class="member-name-link">ANCIENT_CITY</a> - Static variable in class org.spongepowered.api.world.generation.structure.<a href="org/spongepowered/api/world/generation/structure/Structures.html" title="class in org.spongepowered.api.world.generation.structure">Structures</a></dt>
@@ -7791,6 +7796,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Whether a <a href="org/spongepowered/api/entity/vehicle/Boat.html" title="interface in org.spongepowered.api.entity.vehicle"><code>Boat</code></a> can move on land.</div>
 </dd>
+<dt><a href="org/spongepowered/api/data/Keys.html#CAN_PICK_UP_LOOT" class="member-name-link">CAN_PICK_UP_LOOT</a> - Static variable in class org.spongepowered.api.data.<a href="org/spongepowered/api/data/Keys.html" title="class in org.spongepowered.api.data">Keys</a></dt>
+<dd>
+<div class="block">Whether a <a href="org/spongepowered/api/entity/living/Living.html" title="interface in org.spongepowered.api.entity.living"><code>Living</code></a> can pick up loot.</div>
+</dd>
 <dt><a href="org/spongepowered/api/data/Keys.html#CAN_PLACE_AS_BLOCK" class="member-name-link">CAN_PLACE_AS_BLOCK</a> - Static variable in class org.spongepowered.api.data.<a href="org/spongepowered/api/data/Keys.html" title="class in org.spongepowered.api.data">Keys</a></dt>
 <dd>
 <div class="block">Whether a <a href="org/spongepowered/api/entity/FallingBlock.html" title="interface in org.spongepowered.api.entity"><code>FallingBlock</code></a> will place itself upon landing.</div>
@@ -7857,6 +7866,14 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">The scheduled update was cancelled.</div>
 </dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#canConductSignal(int,int,int)" class="member-name-link">canConductSignal(int, int, int)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether the given position can conduct the signal.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#canConductSignal(org.spongepowered.math.vector.Vector3i)" class="member-name-link">canConductSignal(Vector3i)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether the given position can conduct the signal.</div>
+</dd>
 <dt><a href="org/spongepowered/api/block/BlockTypes.html#CANDLE" class="member-name-link">CANDLE</a> - Static variable in class org.spongepowered.api.block.<a href="org/spongepowered/api/block/BlockTypes.html" title="class in org.spongepowered.api.block">BlockTypes</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/item/ItemTypes.html#CANDLE" class="member-name-link">CANDLE</a> - Static variable in class org.spongepowered.api.item.<a href="org/spongepowered/api/item/ItemTypes.html" title="class in org.spongepowered.api.item">ItemTypes</a></dt>
@@ -7875,6 +7892,22 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/tag/ItemTypeTags.html#CANDLES" class="member-name-link">CANDLES</a> - Static variable in class org.spongepowered.api.tag.<a href="org/spongepowered/api/tag/ItemTypeTags.html" title="class in org.spongepowered.api.tag">ItemTypeTags</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#canEmitSignal(java.util.function.Supplier,int,int,int)" class="member-name-link">canEmitSignal(Supplier&lt;? extends SignalType&gt;, int, int, int)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether the given position can emit the signal of the given type.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#canEmitSignal(java.util.function.Supplier,org.spongepowered.math.vector.Vector3i)" class="member-name-link">canEmitSignal(Supplier&lt;? extends SignalType&gt;, Vector3i)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether the given position can emit the signal of the given type.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#canEmitSignal(org.spongepowered.api.world.SignalType,int,int,int)" class="member-name-link">canEmitSignal(SignalType, int, int, int)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether the given position can emit the signal of the given type.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#canEmitSignal(org.spongepowered.api.world.SignalType,org.spongepowered.math.vector.Vector3i)" class="member-name-link">canEmitSignal(SignalType, Vector3i)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether the given position can emit the signal of the given type.</div>
+</dd>
 <dt><a href="org/spongepowered/api/item/inventory/Equipable.html#canEquip(java.util.function.Supplier)" class="member-name-link">canEquip(Supplier&lt;? extends EquipmentType&gt;)</a> - Method in interface org.spongepowered.api.item.inventory.<a href="org/spongepowered/api/item/inventory/Equipable.html" title="interface in org.spongepowered.api.item.inventory">Equipable</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/item/inventory/Equipable.html#canEquip(java.util.function.Supplier,org.spongepowered.api.item.inventory.ItemStackLike)" class="member-name-link">canEquip(Supplier&lt;? extends EquipmentType&gt;, ItemStackLike)</a> - Method in interface org.spongepowered.api.item.inventory.<a href="org/spongepowered/api/item/inventory/Equipable.html" title="interface in org.spongepowered.api.item.inventory">Equipable</a></dt>
@@ -10423,6 +10456,12 @@ loadScripts(document, 'script');</script>
 <div class="block">Returns a transform that is the composition of this transform and the
  given transform.</div>
 </dd>
+<dt><a href="org/spongepowered/api/world/SignalTypes.html#COMPOSITE" class="member-name-link">COMPOSITE</a> - Static variable in class org.spongepowered.api.world.<a href="org/spongepowered/api/world/SignalTypes.html" title="class in org.spongepowered.api.world">SignalTypes</a></dt>
+<dd>
+<div class="block">The combination of <a href="org/spongepowered/api/world/SignalTypes.html#DIRECT"><code>SignalTypes.DIRECT</code></a> and <a href="org/spongepowered/api/world/SignalTypes.html#INDIRECT"><code>SignalTypes.INDIRECT</code></a> signals.<br>
+ Usually depends on block properties to choose between these two signals
+ (e.g.</div>
+</dd>
 <dt><a href="org/spongepowered/api/block/BlockTypes.html#COMPOSTER" class="member-name-link">COMPOSTER</a> - Static variable in class org.spongepowered.api.block.<a href="org/spongepowered/api/block/BlockTypes.html" title="class in org.spongepowered.api.block">BlockTypes</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/effect/particle/ParticleTypes.html#COMPOSTER" class="member-name-link">COMPOSTER</a> - Static variable in class org.spongepowered.api.effect.particle.<a href="org/spongepowered/api/effect/particle/ParticleTypes.html" title="class in org.spongepowered.api.effect.particle">ParticleTypes</a></dt>
@@ -11036,6 +11075,19 @@ loadScripts(document, 'script');</script>
 <dt><a href="org/spongepowered/api/event/block/entity/CookingEvent.Interrupt.html" class="type-name-link" title="interface in org.spongepowered.api.event.block.entity">CookingEvent.Interrupt</a> - Interface in <a href="org/spongepowered/api/event/block/entity/package-summary.html">org.spongepowered.api.event.block.entity</a></dt>
 <dd>
 <div class="block">Fires when the cooking is interrupted causing the current cooking time to reset to 0.</div>
+</dd>
+<dt><a href="org/spongepowered/api/event/block/entity/CookingEvent.Recipe.html" class="type-name-link" title="interface in org.spongepowered.api.event.block.entity">CookingEvent.Recipe</a> - Interface in <a href="org/spongepowered/api/event/block/entity/package-summary.html">org.spongepowered.api.event.block.entity</a></dt>
+<dd>
+<div class="block">Called when a <a href="org/spongepowered/api/item/recipe/cooking/CookingRecipe.html" title="interface in org.spongepowered.api.item.recipe.cooking"><code>CookingRecipe</code></a> is used to place an
+ <a href="org/spongepowered/api/item/inventory/ItemStack.html" title="interface in org.spongepowered.api.item.inventory"><code>ItemStack</code></a> into an <a href="org/spongepowered/api/item/inventory/slot/FuelSlot.html" title="interface in org.spongepowered.api.item.inventory.slot"><code>FuelSlot</code></a></div>
+</dd>
+<dt><a href="org/spongepowered/api/event/block/entity/CookingEvent.Recipe.All.html" class="type-name-link" title="interface in org.spongepowered.api.event.block.entity">CookingEvent.Recipe.All</a> - Interface in <a href="org/spongepowered/api/event/block/entity/package-summary.html">org.spongepowered.api.event.block.entity</a></dt>
+<dd>
+<div class="block">Fires when the client requests a recipe to be cooking as much as possible.</div>
+</dd>
+<dt><a href="org/spongepowered/api/event/block/entity/CookingEvent.Recipe.Single.html" class="type-name-link" title="interface in org.spongepowered.api.event.block.entity">CookingEvent.Recipe.Single</a> - Interface in <a href="org/spongepowered/api/event/block/entity/package-summary.html">org.spongepowered.api.event.block.entity</a></dt>
+<dd>
+<div class="block">Fires when the Client requests a recipe to be smelted once.</div>
 </dd>
 <dt><a href="org/spongepowered/api/event/block/entity/CookingEvent.Start.html" class="type-name-link" title="interface in org.spongepowered.api.event.block.entity">CookingEvent.Start</a> - Interface in <a href="org/spongepowered/api/event/block/entity/package-summary.html">org.spongepowered.api.event.block.entity</a></dt>
 <dd>
@@ -11826,6 +11878,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Creates a <a href="org/spongepowered/api/command/parameter/managed/ValueParameter.html" title="interface in org.spongepowered.api.command.parameter.managed"><code>ValueParameter</code></a> that validates its input against
  a <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/regex/Pattern.html" title="class or interface in java.util.regex" class="external-link"><code>Pattern</code></a>.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#createView(java.lang.String)" class="member-name-link">createView(String)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Creates a new <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a> at the desired key.</div>
 </dd>
 <dt><a href="org/spongepowered/api/data/persistence/DataView.html#createView(org.spongepowered.api.data.persistence.DataQuery)" class="member-name-link">createView(DataQuery)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
 <dd>
@@ -13304,6 +13360,16 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">The default width radius to scan for safe locations.</div>
 </dd>
+<dt><a href="org/spongepowered/api/entity/attribute/AttributeHolder.html#defaultAttribute(java.util.function.Supplier)" class="member-name-link">defaultAttribute(Supplier&lt;? extends AttributeType&gt;)</a> - Method in interface org.spongepowered.api.entity.attribute.<a href="org/spongepowered/api/entity/attribute/AttributeHolder.html" title="interface in org.spongepowered.api.entity.attribute">AttributeHolder</a></dt>
+<dd>
+<div class="block">Gets an immutable copy of the default <a href="org/spongepowered/api/entity/attribute/Attribute.html" title="interface in org.spongepowered.api.entity.attribute"><code>Attribute</code></a>
+ from this entity.</div>
+</dd>
+<dt><a href="org/spongepowered/api/entity/attribute/AttributeHolder.html#defaultAttribute(org.spongepowered.api.entity.attribute.type.AttributeType)" class="member-name-link">defaultAttribute(AttributeType)</a> - Method in interface org.spongepowered.api.entity.attribute.<a href="org/spongepowered/api/entity/attribute/AttributeHolder.html" title="interface in org.spongepowered.api.entity.attribute">AttributeHolder</a></dt>
+<dd>
+<div class="block">Gets an immutable copy of the default <a href="org/spongepowered/api/entity/attribute/Attribute.html" title="interface in org.spongepowered.api.entity.attribute"><code>Attribute</code></a>
+ from this entity.</div>
+</dd>
 <dt><a href="org/spongepowered/api/world/biome/BiomeAttributes.html#defaultAttributes(org.spongepowered.api.registry.RegistryReference)" class="member-name-link">defaultAttributes(RegistryReference&lt;Biome&gt;)</a> - Static method in interface org.spongepowered.api.world.biome.<a href="org/spongepowered/api/world/biome/BiomeAttributes.html" title="interface in org.spongepowered.api.world.biome">BiomeAttributes</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/world/biome/BiomeAttributes.Factory.html#defaultAttributes(org.spongepowered.api.registry.RegistryReference)" class="member-name-link">defaultAttributes(RegistryReference&lt;Biome&gt;)</a> - Method in interface org.spongepowered.api.world.biome.<a href="org/spongepowered/api/world/biome/BiomeAttributes.Factory.html" title="interface in org.spongepowered.api.world.biome">BiomeAttributes.Factory</a></dt>
@@ -13920,6 +13986,10 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/item/ItemTypes.html#DIORITE_WALL" class="member-name-link">DIORITE_WALL</a> - Static variable in class org.spongepowered.api.item.<a href="org/spongepowered/api/item/ItemTypes.html" title="class in org.spongepowered.api.item">ItemTypes</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/world/SignalTypes.html#DIRECT" class="member-name-link">DIRECT</a> - Static variable in class org.spongepowered.api.world.<a href="org/spongepowered/api/world/SignalTypes.html" title="class in org.spongepowered.api.world">SignalTypes</a></dt>
+<dd>
+<div class="block">Powers neighbours.</div>
+</dd>
 <dt><a href="org/spongepowered/api/entity/Entity.html#direction()" class="member-name-link">direction()</a> - Method in interface org.spongepowered.api.entity.<a href="org/spongepowered/api/entity/Entity.html" title="interface in org.spongepowered.api.entity">Entity</a></dt>
 <dd>
 <div class="block">Gets the unit vector representing the direction of this entity.</div>
@@ -20983,6 +21053,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Gets a varlong at the specified absolute index in this buffer.</div>
 </dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#getView(java.lang.String)" class="member-name-link">getView(String)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Gets the <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a> by key, if available.</div>
+</dd>
 <dt><a href="org/spongepowered/api/data/persistence/DataView.html#getView(org.spongepowered.api.data.persistence.DataQuery)" class="member-name-link">getView(DataQuery)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
 <dd>
 <div class="block">Gets the <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a> by path, if available.</div>
@@ -22186,6 +22260,38 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Checks if the displayed text has a shadow.</div>
 </dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#hasSignalAt(java.util.function.Supplier,int,int,int)" class="member-name-link">hasSignalAt(Supplier&lt;? extends SignalType&gt;, int, int, int)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether there is any signal of the given type emitted towards the given position from its neighbours.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#hasSignalAt(java.util.function.Supplier,org.spongepowered.math.vector.Vector3i)" class="member-name-link">hasSignalAt(Supplier&lt;? extends SignalType&gt;, Vector3i)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether there is any signal of the given type emitted towards the given position from its neighbours.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#hasSignalAt(org.spongepowered.api.world.SignalType,int,int,int)" class="member-name-link">hasSignalAt(SignalType, int, int, int)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether there is any signal of the given type emitted towards the given position from its neighbours.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#hasSignalAt(org.spongepowered.api.world.SignalType,org.spongepowered.math.vector.Vector3i)" class="member-name-link">hasSignalAt(SignalType, Vector3i)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether there is any signal of the given type emitted towards the given position from its neighbours.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#hasSignalFrom(java.util.function.Supplier,int,int,int,org.spongepowered.api.util.Direction)" class="member-name-link">hasSignalFrom(Supplier&lt;? extends SignalType&gt;, int, int, int, Direction)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether there is signal of the given type emitted from the given position in the given direction.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#hasSignalFrom(java.util.function.Supplier,org.spongepowered.math.vector.Vector3i,org.spongepowered.api.util.Direction)" class="member-name-link">hasSignalFrom(Supplier&lt;? extends SignalType&gt;, Vector3i, Direction)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether there is signal of the given type emitted from the given position in the given direction.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#hasSignalFrom(org.spongepowered.api.world.SignalType,int,int,int,org.spongepowered.api.util.Direction)" class="member-name-link">hasSignalFrom(SignalType, int, int, int, Direction)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether there is signal of the given type emitted from the given position in the given direction.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#hasSignalFrom(org.spongepowered.api.world.SignalType,org.spongepowered.math.vector.Vector3i,org.spongepowered.api.util.Direction)" class="member-name-link">hasSignalFrom(SignalType, Vector3i, Direction)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns whether there is signal of the given type emitted from the given position in the given direction.</div>
+</dd>
 <dt><a href="org/spongepowered/api/profile/property/ProfileProperty.html#hasSignature()" class="member-name-link">hasSignature()</a> - Method in interface org.spongepowered.api.profile.property.<a href="org/spongepowered/api/profile/property/ProfileProperty.html" title="interface in org.spongepowered.api.profile.property">ProfileProperty</a></dt>
 <dd>
 <div class="block">Tests if this property has a signature.</div>
@@ -22462,6 +22568,17 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Whether <a href="org/spongepowered/api/data/Keys.html#IS_UNBREAKABLE"><code>Keys.IS_UNBREAKABLE</code></a> state of an <a href="org/spongepowered/api/item/inventory/ItemStack.html" title="interface in org.spongepowered.api.item.inventory"><code>ItemStack</code></a> is hidden.</div>
 </dd>
+<dt><a href="org/spongepowered/api/effect/VanishState.html#hidesTabListEntry()" class="member-name-link">hidesTabListEntry()</a> - Method in interface org.spongepowered.api.effect.<a href="org/spongepowered/api/effect/VanishState.html" title="interface in org.spongepowered.api.effect">VanishState</a></dt>
+<dd>
+<div class="block">Gets if the <a href="org/spongepowered/api/entity/Entity.html" title="interface in org.spongepowered.api.entity"><code>Entity</code></a>'s associated <a href="org/spongepowered/api/entity/living/player/tab/TabListEntry.html" title="interface in org.spongepowered.api.entity.living.player.tab"><code>TabListEntry</code></a>
+ should be hidden while invisible.</div>
+</dd>
+<dt><a href="org/spongepowered/api/effect/VanishState.html#hideTabListEntry(boolean)" class="member-name-link">hideTabListEntry(boolean)</a> - Method in interface org.spongepowered.api.effect.<a href="org/spongepowered/api/effect/VanishState.html" title="interface in org.spongepowered.api.effect">VanishState</a></dt>
+<dd>
+<div class="block">If <a href="org/spongepowered/api/effect/VanishState.html#invisible()"><code>VanishState.invisible()</code></a> returns true, this will return the
+ <a href="org/spongepowered/api/effect/VanishState.html" title="interface in org.spongepowered.api.effect"><code>VanishState</code></a> with the desired flag replacing
+ <a href="org/spongepowered/api/effect/VanishState.html#hidesTabListEntry()"><code>VanishState.hidesTabListEntry()</code></a>.</div>
+</dd>
 <dt><a href="org/spongepowered/api/scheduler/TaskPriorities.html#HIGH" class="member-name-link">HIGH</a> - Static variable in class org.spongepowered.api.scheduler.<a href="org/spongepowered/api/scheduler/TaskPriorities.html" title="class in org.spongepowered.api.scheduler">TaskPriorities</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/world/generation/structure/jigsaw/ProcessorLists.html#HIGH_RAMPART" class="member-name-link">HIGH_RAMPART</a> - Static variable in class org.spongepowered.api.world.generation.structure.jigsaw.<a href="org/spongepowered/api/world/generation/structure/jigsaw/ProcessorLists.html" title="class in org.spongepowered.api.world.generation.structure.jigsaw">ProcessorLists</a></dt>
@@ -22476,6 +22593,22 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Get the <a href="org/spongepowered/api/world/server/ServerLocation.html" title="interface in org.spongepowered.api.world.server"><code>ServerLocation</code></a> of the highest block that sunlight can reach in
  the given column.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#highestSignalAt(java.util.function.Supplier,int,int,int)" class="member-name-link">highestSignalAt(Supplier&lt;? extends SignalType&gt;, int, int, int)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns the highest signal of the given type emitted towards the given position from its neighbours.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#highestSignalAt(java.util.function.Supplier,org.spongepowered.math.vector.Vector3i)" class="member-name-link">highestSignalAt(Supplier&lt;? extends SignalType&gt;, Vector3i)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns the highest signal of the given type emitted towards the given position from its neighbours.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#highestSignalAt(org.spongepowered.api.world.SignalType,int,int,int)" class="member-name-link">highestSignalAt(SignalType, int, int, int)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns the highest signal of the given type emitted towards the given position from its neighbours.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#highestSignalAt(org.spongepowered.api.world.SignalType,org.spongepowered.math.vector.Vector3i)" class="member-name-link">highestSignalAt(SignalType, Vector3i)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns the highest signal of the given type emitted towards the given position from its neighbours.</div>
 </dd>
 <dt><a href="org/spongepowered/api/world/volume/block/BlockVolume.html#highestYAt(int,int)" class="member-name-link">highestYAt(int, int)</a> - Method in interface org.spongepowered.api.world.volume.block.<a href="org/spongepowered/api/world/volume/block/BlockVolume.html" title="interface in org.spongepowered.api.world.volume.block">BlockVolume</a></dt>
 <dd>
@@ -23185,6 +23318,10 @@ loadScripts(document, 'script');</script>
 <dt><a href="org/spongepowered/api/data/value/ListValue.html#indexOf(E)" class="member-name-link">indexOf(E)</a> - Method in interface org.spongepowered.api.data.value.<a href="org/spongepowered/api/data/value/ListValue.html" title="interface in org.spongepowered.api.data.value">ListValue</a></dt>
 <dd>
 <div class="block">Queries for the index of the provided element.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/SignalTypes.html#INDIRECT" class="member-name-link">INDIRECT</a> - Static variable in class org.spongepowered.api.world.<a href="org/spongepowered/api/world/SignalTypes.html" title="class in org.spongepowered.api.world">SignalTypes</a></dt>
+<dd>
+<div class="block">Goes through neighbours powering their neighbours.</div>
 </dd>
 <dt><a href="org/spongepowered/api/event/cause/entity/damage/DamageTypes.html#INDIRECT_MAGIC" class="member-name-link">INDIRECT_MAGIC</a> - Static variable in class org.spongepowered.api.event.cause.entity.damage.<a href="org/spongepowered/api/event/cause/entity/damage/DamageTypes.html" title="class in org.spongepowered.api.event.cause.entity.damage">DamageTypes</a></dt>
 <dd>&nbsp;</dd>
@@ -37994,6 +38131,8 @@ loadScripts(document, 'script');</script>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/world/schematic/PaletteTypes.html#registry()" class="member-name-link">registry()</a> - Static method in class org.spongepowered.api.world.schematic.<a href="org/spongepowered/api/world/schematic/PaletteTypes.html" title="class in org.spongepowered.api.world.schematic">PaletteTypes</a></dt>
 <dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/world/SignalTypes.html#registry()" class="member-name-link">registry()</a> - Static method in class org.spongepowered.api.world.<a href="org/spongepowered/api/world/SignalTypes.html" title="class in org.spongepowered.api.world">SignalTypes</a></dt>
+<dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/world/teleport/TeleportHelperFilters.html#registry()" class="member-name-link">registry()</a> - Static method in class org.spongepowered.api.world.teleport.<a href="org/spongepowered/api/world/teleport/TeleportHelperFilters.html" title="class in org.spongepowered.api.world.teleport">TeleportHelperFilters</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/world/weather/WeatherTypes.html#registry()" class="member-name-link">registry()</a> - Static method in class org.spongepowered.api.world.weather.<a href="org/spongepowered/api/world/weather/WeatherTypes.html" title="class in org.spongepowered.api.world.weather">WeatherTypes</a></dt>
@@ -40887,6 +41026,60 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Sets the supported <a href="org/spongepowered/api/data/value/Value.html" title="interface in org.spongepowered.api.data.value"><code>Value</code></a>s onto this <a href="org/spongepowered/api/data/DataManipulator.Mutable.html" title="interface in org.spongepowered.api.data"><code>DataManipulator.Mutable</code></a>.</div>
 </dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(java.lang.String,boolean)" class="member-name-link">set(String, boolean)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(java.lang.String,boolean)" class="member-name-link">set(String, boolean)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given boolean value to this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s key.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(java.lang.String,byte)" class="member-name-link">set(String, byte)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(java.lang.String,byte)" class="member-name-link">set(String, byte)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given byte value to this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s key.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(java.lang.String,double)" class="member-name-link">set(String, double)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(java.lang.String,double)" class="member-name-link">set(String, double)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given double value to this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s key.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(java.lang.String,float)" class="member-name-link">set(String, float)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(java.lang.String,float)" class="member-name-link">set(String, float)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given float value to this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s key.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(java.lang.String,int)" class="member-name-link">set(String, int)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(java.lang.String,int)" class="member-name-link">set(String, int)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given int value to this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s key.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(java.lang.String,long)" class="member-name-link">set(String, long)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(java.lang.String,long)" class="member-name-link">set(String, long)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given long value to this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s key.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(java.lang.String,short)" class="member-name-link">set(String, short)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(java.lang.String,short)" class="member-name-link">set(String, short)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given short value to this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s key.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(java.lang.String,java.lang.Object)" class="member-name-link">set(String, Object)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(java.lang.String,java.lang.Object)" class="member-name-link">set(String, Object)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given Object value to this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s key.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(java.lang.String,java.lang.String)" class="member-name-link">set(String, String)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(java.lang.String,java.lang.String)" class="member-name-link">set(String, String)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given String value to this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s key.</div>
+</dd>
 <dt><a href="org/spongepowered/api/data/MutableDataProviderBuilder.html#set(java.util.function.BiConsumer)" class="member-name-link">set(BiConsumer&lt;H, E&gt;)</a> - Method in interface org.spongepowered.api.data.<a href="org/spongepowered/api/data/MutableDataProviderBuilder.html" title="interface in org.spongepowered.api.data">MutableDataProviderBuilder</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/data/ImmutableDataProviderBuilder.html#set(java.util.function.BiFunction)" class="member-name-link">set(BiFunction&lt;H, E, H&gt;)</a> - Method in interface org.spongepowered.api.data.<a href="org/spongepowered/api/data/ImmutableDataProviderBuilder.html" title="interface in org.spongepowered.api.data">ImmutableDataProviderBuilder</a></dt>
@@ -40905,11 +41098,67 @@ loadScripts(document, 'script');</script>
  this <a href="org/spongepowered/api/data/DataManipulator.Mutable.html" title="interface in org.spongepowered.api.data"><code>DataManipulator.Mutable</code></a> without having to directly set the
  <a href="org/spongepowered/api/data/value/Value.Mutable.html" title="interface in org.spongepowered.api.data.value"><code>Value.Mutable</code></a> and <a href="org/spongepowered/api/data/DataManipulator.Mutable.html#set(org.spongepowered.api.data.value.Value)"><code>DataManipulator.Mutable.set(Value)</code></a> afterwards.</div>
 </dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(org.spongepowered.api.data.persistence.DataQuery,boolean)" class="member-name-link">set(DataQuery, boolean)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(org.spongepowered.api.data.persistence.DataQuery,boolean)" class="member-name-link">set(DataQuery, boolean)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given boolean value according to the given path relative to
+ this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s path.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(org.spongepowered.api.data.persistence.DataQuery,byte)" class="member-name-link">set(DataQuery, byte)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(org.spongepowered.api.data.persistence.DataQuery,byte)" class="member-name-link">set(DataQuery, byte)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given byte value according to the given path relative to
+ this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s path.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(org.spongepowered.api.data.persistence.DataQuery,double)" class="member-name-link">set(DataQuery, double)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(org.spongepowered.api.data.persistence.DataQuery,double)" class="member-name-link">set(DataQuery, double)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given double value according to the given path relative to
+ this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s path.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(org.spongepowered.api.data.persistence.DataQuery,float)" class="member-name-link">set(DataQuery, float)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(org.spongepowered.api.data.persistence.DataQuery,float)" class="member-name-link">set(DataQuery, float)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given float value according to the given path relative to
+ this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s path.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(org.spongepowered.api.data.persistence.DataQuery,int)" class="member-name-link">set(DataQuery, int)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(org.spongepowered.api.data.persistence.DataQuery,int)" class="member-name-link">set(DataQuery, int)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given int value according to the given path relative to
+ this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s path.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(org.spongepowered.api.data.persistence.DataQuery,long)" class="member-name-link">set(DataQuery, long)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(org.spongepowered.api.data.persistence.DataQuery,long)" class="member-name-link">set(DataQuery, long)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given long value according to the given path relative to
+ this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s path.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(org.spongepowered.api.data.persistence.DataQuery,short)" class="member-name-link">set(DataQuery, short)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(org.spongepowered.api.data.persistence.DataQuery,short)" class="member-name-link">set(DataQuery, short)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given short value according to the given path relative to
+ this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s path.</div>
+</dd>
 <dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(org.spongepowered.api.data.persistence.DataQuery,java.lang.Object)" class="member-name-link">set(DataQuery, Object)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(org.spongepowered.api.data.persistence.DataQuery,java.lang.Object)" class="member-name-link">set(DataQuery, Object)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
 <dd>
 <div class="block">Sets the given Object value according to the given path relative to
+ this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s path.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataContainer.html#set(org.spongepowered.api.data.persistence.DataQuery,java.lang.String)" class="member-name-link">set(DataQuery, String)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence">DataContainer</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#set(org.spongepowered.api.data.persistence.DataQuery,java.lang.String)" class="member-name-link">set(DataQuery, String)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Sets the given String value according to the given path relative to
  this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>'s path.</div>
 </dd>
 <dt><a href="org/spongepowered/api/data/DataManipulator.Mutable.html#set(org.spongepowered.api.data.value.Value)" class="member-name-link">set(Value&lt;?&gt;)</a> - Method in interface org.spongepowered.api.data.<a href="org/spongepowered/api/data/DataManipulator.Mutable.html" title="interface in org.spongepowered.api.data">DataManipulator.Mutable</a></dt>
@@ -42464,6 +42713,34 @@ loadScripts(document, 'script');</script>
 <dt><a href="org/spongepowered/api/block/entity/Sign.SignText.html" class="type-name-link" title="interface in org.spongepowered.api.block.entity">Sign.SignText</a> - Interface in <a href="org/spongepowered/api/block/entity/package-summary.html">org.spongepowered.api.block.entity</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/data/BlockStateKeys.html#SIGNAL_FIRE" class="member-name-link">SIGNAL_FIRE</a> - Static variable in class org.spongepowered.api.data.<a href="org/spongepowered/api/data/BlockStateKeys.html" title="class in org.spongepowered.api.data">BlockStateKeys</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/registry/RegistryTypes.html#SIGNAL_TYPE" class="member-name-link">SIGNAL_TYPE</a> - Static variable in class org.spongepowered.api.registry.<a href="org/spongepowered/api/registry/RegistryTypes.html" title="class in org.spongepowered.api.registry">RegistryTypes</a></dt>
+<dd>&nbsp;</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" class="type-name-link" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a> - Interface in <a href="org/spongepowered/api/world/volume/game/package-summary.html">org.spongepowered.api.world.volume.game</a></dt>
+<dd>
+<div class="block">A volume aware of the signal that can "power" blocks.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#signalFrom(java.util.function.Supplier,int,int,int,org.spongepowered.api.util.Direction)" class="member-name-link">signalFrom(Supplier&lt;? extends SignalType&gt;, int, int, int, Direction)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns the signal of the given type emitted from the given position in the given direction.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#signalFrom(java.util.function.Supplier,org.spongepowered.math.vector.Vector3i,org.spongepowered.api.util.Direction)" class="member-name-link">signalFrom(Supplier&lt;? extends SignalType&gt;, Vector3i, Direction)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns the signal of the given type emitted from the given position in the given direction.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#signalFrom(org.spongepowered.api.world.SignalType,int,int,int,org.spongepowered.api.util.Direction)" class="member-name-link">signalFrom(SignalType, int, int, int, Direction)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns the signal of the given type emitted from the given position in the given direction.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html#signalFrom(org.spongepowered.api.world.SignalType,org.spongepowered.math.vector.Vector3i,org.spongepowered.api.util.Direction)" class="member-name-link">signalFrom(SignalType, Vector3i, Direction)</a> - Method in interface org.spongepowered.api.world.volume.game.<a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game">SignalAwareVolume</a></dt>
+<dd>
+<div class="block">Returns the signal of the given type emitted from the given position in the given direction.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/SignalType.html" class="type-name-link" title="interface in org.spongepowered.api.world">SignalType</a> - Interface in <a href="org/spongepowered/api/world/package-summary.html">org.spongepowered.api.world</a></dt>
+<dd>
+<div class="block">Represents a type of the signal in the <a href="org/spongepowered/api/world/volume/game/SignalAwareVolume.html" title="interface in org.spongepowered.api.world.volume.game"><code>SignalAwareVolume</code></a>.</div>
+</dd>
+<dt><a href="org/spongepowered/api/world/SignalTypes.html" class="type-name-link" title="class in org.spongepowered.api.world">SignalTypes</a> - Class in <a href="org/spongepowered/api/world/package-summary.html">org.spongepowered.api.world</a></dt>
 <dd>&nbsp;</dd>
 <dt><a href="org/spongepowered/api/profile/property/ProfileProperty.html#signature()" class="member-name-link">signature()</a> - Method in interface org.spongepowered.api.profile.property.<a href="org/spongepowered/api/profile/property/ProfileProperty.html" title="interface in org.spongepowered.api.profile.property">ProfileProperty</a></dt>
 <dd>
@@ -44353,6 +44630,10 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Gets a <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html" title="class or interface in java.util.stream" class="external-link"><code>Stream</code></a> of all <a href="org/spongepowered/api/registry/RegistryEntry.html" title="interface in org.spongepowered.api.registry"><code>entries</code></a> within.</div>
 </dd>
+<dt><a href="org/spongepowered/api/data/value/ValueContainer.html#streamKeys()" class="member-name-link">streamKeys()</a> - Method in interface org.spongepowered.api.data.value.<a href="org/spongepowered/api/data/value/ValueContainer.html" title="interface in org.spongepowered.api.data.value">ValueContainer</a></dt>
+<dd>
+<div class="block">Gets all applicable <a href="org/spongepowered/api/data/Key.html" title="interface in org.spongepowered.api.data"><code>Key</code></a>s for this <a href="org/spongepowered/api/data/value/ValueContainer.html" title="interface in org.spongepowered.api.data.value"><code>ValueContainer</code></a>.</div>
+</dd>
 <dt><a href="org/spongepowered/api/profile/GameProfileCache.html#streamOfMatches(java.lang.String)" class="member-name-link">streamOfMatches(String)</a> - Method in interface org.spongepowered.api.profile.<a href="org/spongepowered/api/profile/GameProfileCache.html" title="interface in org.spongepowered.api.profile">GameProfileCache</a></dt>
 <dd>
 <div class="block">Returns a stream of matching cached <a href="org/spongepowered/api/profile/GameProfile.html" title="interface in org.spongepowered.api.profile"><code>GameProfile</code></a>s whose last
@@ -44378,9 +44659,22 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Gets a <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html" title="class or interface in java.util.stream" class="external-link"><code>Stream</code></a> of the <a href="org/spongepowered/api/registry/Registry.html" title="interface in org.spongepowered.api.registry"><code>registries</code></a> in this holder within a root.</div>
 </dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#streamRootKeys()" class="member-name-link">streamRootKeys()</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Gets a Stream containing all root keys for this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataView.html#streamRootValues()" class="member-name-link">streamRootValues()</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence">DataView</a></dt>
+<dd>
+<div class="block">Gets a Stream containing all root keys and their values for this <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a>.</div>
+</dd>
 <dt><a href="org/spongepowered/api/service/economy/EconomyService.html#streamUniqueAccounts()" class="member-name-link">streamUniqueAccounts()</a> - Method in interface org.spongepowered.api.service.economy.<a href="org/spongepowered/api/service/economy/EconomyService.html" title="interface in org.spongepowered.api.service.economy">EconomyService</a></dt>
 <dd>
 <div class="block">Gets a <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html" title="class or interface in java.util.stream" class="external-link"><code>Stream</code></a> of all available <a href="org/spongepowered/api/service/economy/account/UniqueAccount.html" title="interface in org.spongepowered.api.service.economy.account"><code>UniqueAccount</code></a>s.</div>
+</dd>
+<dt><a href="org/spongepowered/api/data/value/ValueContainer.html#streamValues()" class="member-name-link">streamValues()</a> - Method in interface org.spongepowered.api.data.value.<a href="org/spongepowered/api/data/value/ValueContainer.html" title="interface in org.spongepowered.api.data.value">ValueContainer</a></dt>
+<dd>
+<div class="block">Gets all applicable <a href="org/spongepowered/api/data/value/Value.html" title="interface in org.spongepowered.api.data.value"><code>Value</code></a>s associated with this
+ <a href="org/spongepowered/api/data/value/ValueContainer.html" title="interface in org.spongepowered.api.data.value"><code>ValueContainer</code></a>.</div>
 </dd>
 <dt><a href="org/spongepowered/api/service/economy/EconomyService.html#streamVirtualAccounts()" class="member-name-link">streamVirtualAccounts()</a> - Method in interface org.spongepowered.api.service.economy.<a href="org/spongepowered/api/service/economy/EconomyService.html" title="interface in org.spongepowered.api.service.economy">EconomyService</a></dt>
 <dd>
@@ -46569,6 +46863,12 @@ loadScripts(document, 'script');</script>
 <dd>
 <div class="block">Gets the Vector3d with the given <a href="org/spongepowered/api/util/AxisDirection.html" title="enum class in org.spongepowered.api.util"><code>AxisDirection</code></a>.</div>
 </dd>
+<dt><a href="org/spongepowered/api/data/persistence/DataSerializable.html#toView(org.spongepowered.api.data.persistence.DataView)" class="member-name-link">toView(DataView)</a> - Method in interface org.spongepowered.api.data.persistence.<a href="org/spongepowered/api/data/persistence/DataSerializable.html" title="interface in org.spongepowered.api.data.persistence">DataSerializable</a></dt>
+<dd>
+<div class="block">Serializes this object and applies the provided
+ data to the provided <a href="org/spongepowered/api/data/persistence/DataView.html" title="interface in org.spongepowered.api.data.persistence"><code>DataView</code></a> instead of creating
+ a new <a href="org/spongepowered/api/data/persistence/DataContainer.html" title="interface in org.spongepowered.api.data.persistence"><code>DataContainer</code></a>, reducing nested information.</div>
+</dd>
 <dt><a href="org/spongepowered/api/world/storage/ChunkLayout.html#toWorld(int,int,int)" class="member-name-link">toWorld(int, int, int)</a> - Method in interface org.spongepowered.api.world.storage.<a href="org/spongepowered/api/world/storage/ChunkLayout.html" title="interface in org.spongepowered.api.world.storage">ChunkLayout</a></dt>
 <dd>
 <div class="block">Converts chunk coordinates to world coordinates.</div>
@@ -48232,6 +48532,7 @@ loadScripts(document, 'script');</script>
      <a href="org/spongepowered/api/effect/VanishState.html#createsSounds()"><code>VanishState.createsSounds()</code></a> = <code>true</code>
      <a href="org/spongepowered/api/effect/VanishState.html#createsParticles()"><code>VanishState.createsParticles()</code></a> = <code>true</code>
      <a href="org/spongepowered/api/effect/VanishState.html#triggerVibrations()"><code>VanishState.triggerVibrations()</code></a> = <code>false</code>
+     <a href="org/spongepowered/api/effect/VanishState.html#hidesTabListEntry()"><code>VanishState.hidesTabListEntry()</code></a> = <code>false</code>
  </div>
 </dd>
 <dt><a href="org/spongepowered/api/effect/VanishState.html#unvanished()" class="member-name-link">unvanished()</a> - Static method in interface org.spongepowered.api.effect.<a href="org/spongepowered/api/effect/VanishState.html" title="interface in org.spongepowered.api.effect">VanishState</a></dt>
@@ -49008,6 +49309,7 @@ the order they are declared.</div>
      <a href="org/spongepowered/api/effect/VanishState.html#createsSounds()"><code>VanishState.createsSounds()</code></a> = <code>false</code>
      <a href="org/spongepowered/api/effect/VanishState.html#createsParticles()"><code>VanishState.createsParticles()</code></a> = <code>false</code>
      <a href="org/spongepowered/api/effect/VanishState.html#triggerVibrations()"><code>VanishState.triggerVibrations()</code></a> = <code>false</code>
+     <a href="org/spongepowered/api/effect/VanishState.html#hidesTabListEntry()"><code>VanishState.hidesTabListEntry()</code></a> = <code>true</code>
  </div>
 </dd>
 <dt><a href="org/spongepowered/api/effect/VanishState.html#vanished()" class="member-name-link">vanished()</a> - Static method in interface org.spongepowered.api.effect.<a href="org/spongepowered/api/effect/VanishState.html" title="interface in org.spongepowered.api.effect">VanishState</a></dt>
